@@ -94,6 +94,14 @@ export default function LabTestsLayout() {
           ),
         }}
       />
+      {/* Hidden Stack Navigator for Detail Screens */}
+      <Tabs.Screen
+        name="details"
+        options={{
+          href: null,
+          tabBarButton: () => null,
+        }}
+      />
     </Tabs>
   );
 }
